@@ -1,1 +1,1 @@
-Welcome to the Shishiji wiki!
+Welcome to the Shishiji Wiki. You can know the truth by chance.
