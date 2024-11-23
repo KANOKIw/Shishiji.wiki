@@ -1,4 +1,4 @@
-### Inheriting
+# Inheriting
 
 Upon successfully cloning and building the repository, please ensure that you read the following instructions.
 
