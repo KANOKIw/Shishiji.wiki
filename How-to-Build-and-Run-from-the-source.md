@@ -19,6 +19,7 @@ To install and build all necessary dependencies, please use the following comman
 cd Shishiji
 npm install
 ```
+(You may notice from `/extensions/npmr`, which was made to set up the development environment on different devices, that `npmr` essentially performs the same task as this command. It was the so-called reinvention of the wheel!!)
 Once you have confirmed that `npx` is installed, you may proceed to run the server for the web application by executing:
 ```
 .\scripts\server\Server.bat
@@ -31,6 +32,6 @@ The core application code resides in the `/src/` directory. The `server` directo
 
 ### Ofos
 
-Ofos is a specialized extension developed for `@ts-check`-ed JavaScript to ensure that all types are recognized prior to operations, preventing potential issues. To activate this extension, build the project located under `/extensions/ofos` to generate the corresponding `.vsix` file, which can then be installed. Alternatively, it can be downloaded from [here](https://marketplace.visualstudio.com/items?itemName=kanokiw.ofos-kanokiw). For configuration, the `/.vscode/ofos.json` file included in this repository is sufficient and requires no additional modifications. Once downloaded, it becomes easier to edit.
+Ofos is a specialized extension developed for JavaScript to ensure that all types are recognized before any operations, preventing potential issues. It operates in a primitive manner by setting all files containing necessary types for development into an editable state upon the launch of VSCode, enabling their recognition. To activate this extension, build the project located under `/extensions/ofos` to generate the corresponding `.vsix` file, which can then be installed. Alternatively, it can be downloaded from [here](https://marketplace.visualstudio.com/items?itemName=kanokiw.ofos-kanokiw). For configuration, the `/.vscode/ofos.json` file included in this repository is sufficient and requires no additional modifications. Once downloaded, it becomes easier to edit.
 
 After making modifications to the scripts within the `assets` folder, you must execute a compilation script that combines all the client-side Diverge scripts. To do so, run `/scripts/BuildApp.cpp` using your C/C++ compiler. The resulting combined and minified files will be placed in `/src/assets/builds` (this does not require further mention). The code for the article editor is located in `/src/assets/editor` and will also be compiled by the C++ script. The server-side scripts are primarily located in `/src/server/handler` and are, unfortunately, written using classes (I apologize for the unconventional coding style).
