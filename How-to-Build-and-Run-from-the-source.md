@@ -19,7 +19,7 @@ To install and build all necessary dependencies, please use the following comman
 cd Shishiji
 npm install
 ```
-(You may notice from `/extensions/npmr`, which was made to set up the development environment on different devices, that `npmr` essentially performs the same task as this command. It was the so-called reinvention of the wheel!!)
+(You may notice from the directory `/extensions/npmr`, which was made to set up the development environment on different devices, that `npmr` essentially performs the same task as this command. It was the so-called reinvention of the wheel!!)a
 Once you have confirmed that `npx` is installed, you may proceed to run the server for the web application by executing:
 ```
 .\scripts\server\Server.bat
@@ -28,7 +28,7 @@ This will launch both the primary web application server and the server responsi
 
 ## Editing
 
-The core application code resides in the `/src/` directory. The `server` directory contains the server-side source code, while the `assets` directory houses the client-side Diverge scripts (primarily written in JavaScript). 
+The core application code resides in the directory `/src`. The  directory `/src/server` contains the server-side source code, while the directory `/src/assets` houses the client-side Diverge scripts (primarily written in JavaScript). 
 
 ### Ofos
 
