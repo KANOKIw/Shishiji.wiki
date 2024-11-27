@@ -28,7 +28,7 @@ This will launch both the primary web application server and the server responsi
 
 ## Editing
 
-The core application code resides within the directory `/src`. The  directory `/src/server` contains the server-side source code, while the directory `/src/assets` houses the client-side scripts of [Diverge](https://shishijifes.com) (primarily written in JavaScript). 
+The core application code resides within the directory `/src`. The  directory `/src/server` contains the server-side source code, while the directory `/src/assets` houses the client-side scripts of [Diverge](https://shishijifes.com). 
 
 ### Ofos
 
